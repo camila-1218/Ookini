@@ -1,0 +1,102 @@
+<!DOCTYPE html> <!--lo que sigue es html moderno interpretalo asi-->
+<html lang="es"> <!--//lenguaje del documento-->
+
+<head> <!--// informacion sobre la pagina-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ookini</title> <!--// titulo que se ve en la petaña del navegador-->
+
+    <link rel="stylesheet" href="styles.css"> <!--// enlace a la hoja de estilos-->
+</head>
+
+<body><!--//visitante ve cuando dentra-->
+
+
+    <header> <!--// contenido visible que cumple el rol de cabezara-->
+        <h1>Ookini</h1> <!--// encabezado mas importante 1 por pagina-->
+
+        <h2>Café de especialidad</h2> <!--// encabezado de 2 nivel pueden haber varios -->
+
+        <nav> <!--// barra de navegacion-->
+            <a href="#nosotros">Nosotros</a>
+            <a href="#metodos">Métodos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+
+    </header>
+
+    <main> <!--// contenido principal de la pagina-->
+
+
+
+        <p>Ookini significa gracias en Kansai, la region de Japon donde estan Kioto y usaka, y donde nació el método
+            Kyoto drip que preparamos en barra. Es una palabra que se dice mucho y se dice rápido, una forna de
+            agradecer que no necesita ceremonia. Nos quedamos con ella porque resume algo de cómo entendemos este
+            oficio: el café es un acto de gratitud hacia quien cultivó el grano, hacia quien lo tostó, y hacia quien se
+            sienta a tomarlo sin afán. Servimos café de especialidad preparado con métodos lentos, granos seleccionados
+            de productores que conocemos por nombre, y la atención que cada taza merece. Nada se hace de prisa, y nada
+            se hace en piloto automático</p><!--// parrafos -->
+
+        <section id="metodos"> <!--// seccion de contenido-->
+
+            <h2>Métodos de preparación</h2>
+
+            <h3 class="metodo-titulo">V60</h3>
+            <p>Filtrado por goteo con molienda media.
+                El agua cae despacio sobre el café durante tres minutos y arrastra
+                notas limpias y brillantes. Es el método más versátil de la barra
+                y el mejor para descubrir la personalidad de un grano nuevo.
+                <span class="precio">$3</span>
+            </p><!--// parrafos -->
+
+            <h3 class="metodo-titulo">Kyoto Drip</h3>
+            <p>Extracción en frío gota a gota durante ocho horas. Molienda media
+                gruesa, agua a temperatura ambiente, paciencia japonesa.
+                El resultado es un café denso, dulce y con muy poca acidez.
+                Lo dejamos preparándose desde la noche anterior.
+                <span class="precio">$7</span>
+            </p><!--// parrafos -->
+
+            <h3 class="metodo-titulo">Siphon japones</h3>
+
+            <p>Método de vacío con molienda media fina. El agua sube por presión,
+                se mezcla con el café durante un minuto, y baja filtrada cuando se
+                apaga la llama. Tarda cuatro minutos en total y produce una taza
+                limpia y aromática.
+                <span class="precio">$8</span>
+            </p><!--// parrafos -->
+
+            <h3 class="metodo-titulo">Prensa Francesa</h3>
+
+            <p>Inmersión total con molienda gruesa durante cuatro minutos.
+                Sin filtro de papel, los aceites del café pasan a la taza y
+                construyen un cuerpo redondo y robusto. Es nuestro único método
+                sin reserva, listo apenas lo pides.
+                <span class="precio">$3</span>
+            </p><!--// parrafos -->
+
+        </section>
+
+        <section id="reservas">
+            <p>Tazas disponibles para hoy: <span id="contador-tazas">50</span></p>
+            <button id="boton-reservar">Reserva una Taza</button>
+        </section>
+
+
+    </main>
+
+    <footer id="contacto"> <!--// contenido visible que cumple el rol de pie de pagina-->
+
+        <img src="logo.png" alt="Barra de Ookini, cafe de especialidad" width="250">
+
+        <p>Abierto todos los dias, de 8 a.m. a 8 p.m.</p>
+        <p>Direccion, Cra. 7 #71-21 Bogota D.C</p>
+
+    </footer>
+
+    
+    <script src="script.js"></script> <!--// enlace a un archivo de javascript-->
+</body>
+
+</html>
